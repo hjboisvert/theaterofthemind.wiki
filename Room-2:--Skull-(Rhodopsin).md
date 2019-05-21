@@ -16,7 +16,8 @@ Testing Lights
  
 3.	There is a button under some black tape that lets you test the lights if their working, press the button, it should make a quick flash letting you know it is working and ready to go!
 
-(NOTES)
+(ATTENTION!)
+
 ❖	Mod Lights: There is an option for regular house lights on the battery, press the mod lights switch/button to toggle between 2 different light intensities
 
 ❖	Sync input: Lets you connect a pocket wizard adapter which is an infrared sensor that allows you to control other lights with the pocketwizard at the same time
