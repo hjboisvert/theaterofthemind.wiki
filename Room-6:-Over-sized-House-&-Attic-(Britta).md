@@ -25,6 +25,13 @@ PixPro 4K cameras + Fans (Hardware Setup)
 
 //Software
 
+Step 1: Stitcher
+1.	Turn on computer
+2.	Launch the Stitcher program on the desktop
+3.	Go to the Display settings on the computer
+a.	Make sure a second display is attached since the HDMI to SDI converter comes up as a second display
+
+Step 2: Connection
 1.	Look for Black Magic Design in Windows search bar
 2.	Open Black Magic Desktop Video Setup
 3.	Make sure SDI connection is working (SDI box has framerate 29.97)
@@ -37,8 +44,22 @@ PixPro 4K cameras + Fans (Hardware Setup)
 8.      Click on Library, and open the Doll file
 9.      Verify that the headset is receiving the same input
 
-
-
+Step 3: Tower Computers
+1.	Look for Black Magic Design in Windows
+2.	Black Magic Desktop Video Setup
+3.	Make sure SDI connection is happening
+        a. SDI box with framerate 29.97
+        b. Deck Link Mini Recorder 4k (little dot and SDI)
+        c. Resolution – 2160p
+        d. Frame rate – 29.97
+4.	Black Magic Media Express
+        a. Video editing layout
+        b. Capture tab on the right hand side
+        c. You will see a live feed coming in
+5.	Once those two things are go, open up Oculus
+        a. Click on Library
+        b. Open Doll, which launches the Unity file
+6.      Make sure what’s on screen is coming through the headset
 
 
 
