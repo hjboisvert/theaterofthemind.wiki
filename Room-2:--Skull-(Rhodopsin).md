@@ -10,7 +10,7 @@ Studio Lights (Hardware)
 3.	Plug the battery pack into an outlet , the cable has a twist lock, make sure it's secure
 
 Testing Lights
-1.	The battery pack has power adjustments that range from Full - Half - Quarter. They can be used to change the amount of power that goes through the lights which affects the lumines.
+1.	The battery pack has power adjustments that range from Full - Half - Quarter. They can be used to change the amount of power that goes through the lights which affects the lumens.
 
 2.	Set the range to full or half and then power on the battery, wait for 2 beeps to sound, that's how you know it is ready to use
  
@@ -18,5 +18,7 @@ Testing Lights
 
 (NOTES)
 ❖	Mod Lights: There is an option for regular house lights on the battery, press the mod lights switch/button to toggle between 2 different light intensities
+
 ❖	Sync input: Lets you connect a pocket wizard adapter which is an infrared sensor that allows you to control other lights with the pocketwizard at the same time
+
 ❖	Important Power Down Instruction: When you turn off the power from the battery pack, press the test button one or two more times to discharge the last bit of power that is in the battery. Now you should be safer to start disconnecting!
