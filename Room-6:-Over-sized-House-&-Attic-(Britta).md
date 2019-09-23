@@ -62,23 +62,21 @@ Step 3: Tower Computers
 6.	Make sure what’s on screen is coming through the headset
 
 
-##
+## How it works:
 
 ** Real-Time Stitcher & Custom Unity Player - Proprietary & Compiled >> no source code available.**
-
-How it works:
 
 Stitcher, OpenGL, takes input from two black magic capture cards, and flattens them, so it comes out as a stereo rectangular.
 
 The flattened image (functions like a texture) which can then be mapped onto a sphere via Unity Player on the receiving end.
 
-The 4K SDI feed & maps the flattened, stitched image onto a sphere, which then integrates with the VR headset, so that everyone is in the middle of the sphere.
+The 4K SDI feed maps the flattened, stitched image onto a sphere, which then integrates with the VR headset, so that everyone is in the middle of the sphere.
 
 Everything is uncompressed, just goes through a series of conversions. Only gets degraded from fisheye stretching towards to the center feed of the camera.
 
-Each camera ends up becoming half 4K, bc split the resolution.
+Each camera ends up becoming half 4K, bc the resolution is split.
 
-Only way to up the resolution is with new cameras, and new signals = 8K camera. Transport 8K signals.
+Only way to up the resolution is with new cameras, and new signals = 8K camera, transport 8K signals.
 
 Instead of merging to 2 - 4K rectangular images, we could double the signal capture card to double the vertical resolution.
 
