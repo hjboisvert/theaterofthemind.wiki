@@ -18,7 +18,7 @@ Black Magic Splitter 4K
 2.	Take (SDI cable) input from the HDMI to SDI converter to Black Magic SDI
 3.	Connect the outputs to however many towers you want via (SDI cable) 
 
-PixPro 4K cameras + Fans (Hardware Setup)
+Kodak PixPro SP360 4K cameras + Fans (Hardware Setup)
 1.	Take the battery pack labeled (Camera Battery) and connect both the cameras to it with a (USB) and then put the battery pack into an outlet
 2.	Output (micro USB) from cameras to HDMI input to Stitcher PC
 3.	Apply the cooling fans behind the cameras for cooling when the fans overheat.
