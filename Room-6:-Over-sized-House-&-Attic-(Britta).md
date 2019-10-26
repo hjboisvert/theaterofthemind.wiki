@@ -88,7 +88,7 @@ However, if we found a video card that outputs 8K, we could put signal processin
 
 ## Schematic
 
-From Tech Camp (done by my student, missing 2nd monitor hooked up the stitcher computer)
+From Tech Camp (done by my student, missing 2nd monitor hooked up to the stitcher computer):
 
 [[https://drive.google.com/drive/u/0/folders/1SHKCgqC3rP7R8pVMOU5ntnun_T1e7t6J]]
 
