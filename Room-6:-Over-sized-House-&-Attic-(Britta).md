@@ -86,5 +86,9 @@ Challenges: Not going to find 8K cameras that are small enough. Nothing new that
 
 However, if we found a video card that outputs 8K, we could put signal processing in it. Have both images coming from same side, then re-split back to two sides. Need video splitters which is quite expensive.
 
+## Schematic
 
+From Tech Camp (done by my student, missing 2nd monitor hooked up the stitcher computer)
+
+[[https://drive.google.com/drive/u/0/folders/1SHKCgqC3rP7R8pVMOU5ntnun_T1e7t6J]]
 
