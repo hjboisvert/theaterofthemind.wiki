@@ -22,15 +22,27 @@ Kodak PixPro SP360 4K cameras + Fans (Hardware Setup)
 1.	Take the battery pack labeled (Camera Battery) and connect both the cameras to it with a (USB) and then put the battery pack into an outlet
 2.	Output (micro USB) from cameras to HDMI input to Stitcher PC
 3.	Apply the cooling fans behind the cameras for cooling when the fans overheat.
+4.      When you power on the computers; the PC should notify you that the cameras are connected by beeping twice 
+        to notify you that it’s ready to use. Then the cameras will ask for date and time set up which you can 
+        skip by just pressing the record button. 
+5.      After that click the wifi button 2 times to switch it to "record mode."
+
+
 
 //Software
 
 Step 1: Stitcher
 1.	Turn on computer
-2.	Launch the Stitcher program on the desktop
+2.	Launch the Stitcher program (VR_Stitcher.exe) on the desktop (this is the only program that should be 
+        running).
 3.	Go to the Display settings on the computer
 4.	Make sure a second display is attached since the HDMI to SDI converter comes up as a second display
-
+5.      The program will be running, but the screen should still be black. This indicates that the feed is going 
+        through the SDI cable. (NB* if you see the view of the cameras on the screen then there is something wrong 
+        through the data transferring (i.e. black magic box converter isn't powered on or working correctly).
+6.      On the bottom where the taskbar is, you should see one icon activated, when you hover your mouse over it 
+        the "main window," you should be able to see the stitched stereo perspective, one on top of the other.
+ 
 Step 2: Connection
 1.	Look for Black Magic Design in Windows search bar
 2.	Open Black Magic Desktop Video Setup
