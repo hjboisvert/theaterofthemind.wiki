@@ -40,7 +40,7 @@ Step 2: Connection
         b. Frame rate - 29.97
 5.	Open Black Magic Media Express
 6.	Click on the Capture tab on the right hand side (You should see a live feed coming in)
-7.	Once the two connections are working, open the Oculus app
+7.	Once the two connections are working, open the Oculus app on the desktop [this is tower]
 8.	Click on Library, and open the Doll file
 9.	Verify that the headset is receiving the same input
 
